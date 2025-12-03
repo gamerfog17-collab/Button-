@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<title>Документ з кнопками та посиланнями</title>
+<style>
+.btn{
+  display:inline-block;
+  padding:10px 20px;
+  background:#4CAF50;
+  color:white;
+  border-radius:8px;
+  text-decoration:none;
+  font-weight:bold;
+}
+.btn:hover{background:#45a049;}
+</style>
+<script>
+function showAlert(){
+  alert("Функція JavaScript виконана!");
+}
+</script>
+</head>
+<body>
+<h1 id="top">Кнопки</h1>
+
+<h2>Внутрішні посилання</h2>
+<a class="btn" href="#section1">Перейти до Розділу 1</a>
+<a class="btn" href="#section2">Перейти до Розділу 2</a>
+
+<h2>Посилання на попередні роботи</h2>
+<a class="btn" href="https://github.com/gamerfog17-collab/Mark/blob/8d4f21c4a74c7bde3f8cea89b697273b61df1b5b/html_markup_doc.html" target="_blank">HTML-розмітка</a>
+<a class="btn" href="https://github.com/gamerfog17-collab/Table./tree/2af6b967c11200d14a1c68ef9f26e281e7bf26b7" target="_blank">Самостійна робота</a>
+<a class="btn" href="https://github.com/gamerfog17-collab/Table./tree/2af6b967c11200d14a1c68ef9f26e281e7bf26b7" target="_blank">Доповідь Право</a>
+
+<h2>Кнопка з генератора (приклад)</h2>
+<a href="#" style="background:#1e90ff;padding:12px 22px;color:#fff;border-radius:10px;text-decoration:none;">Згенерована кнопка</a>
+
+<h2>Готова кнопка з сайту</h2>
+<a href="#" style="padding:10px 18px;border:2px solid #000;border-radius:6px;font-weight:bold;text-decoration:none;">Готова кнопка</a>
+
+<h2>Кнопка запуску JavaScript</h2>
+<button onclick="showAlert()" style="padding:10px 20px;background:#ff5722;color:#fff;border:none;border-radius:5px;">Запустити JS</button>
+
+<hr>
+<h2 id="section1">Розділ 1</h2>
+<p>Довгий текст про розділ 1... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Integer vitae nibh nec justo ultricies fermentum. Nam porta, sapien sed bibendum suscipit, justo arcu tincidunt est, ut bibendum sapien lorem id nunc. Vivamus id gravida nunc. Praesent aliquet odio sed risus lacinia, vitae cursus lacus consequat. Morbi ut quam id elit gravida suscipit. Suspendisse potenti.</p>
+
+<hr>
+<h2 id="section2">Розділ 2</h2>
+<p>Ще більше тексту... Lorem ipsum dolor sit amet, consectetur adipiscing elit. Curabitur dignissim orci nulla, sit amet tempor elit hendrerit et. Cras eleifend mi nec nunc ultricies commodo. Fusce suscipit, sapien vitae commodo malesuada, neque turpis tempor odio, non porta nisl dolor vitae neque.</p>
+
+<a class="btn" href="#top">На початок</a>
+
+</body>
+</html>
